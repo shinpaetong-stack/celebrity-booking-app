@@ -14,6 +14,8 @@
     .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.celebrity{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s,border-color .2s}.celebrity:hover{transform:translateY(-3px);border-color:#63563d}.photo{height:275px;background:linear-gradient(135deg,#25272c,#111);position:relative;overflow:hidden}.photo img{width:100%;height:100%;object-fit:cover;display:block}.photo .initial{height:100%;display:grid;place-items:center;font:70px Georgia,serif;color:#9a8357}.tag{position:absolute;left:14px;top:14px;background:rgba(10,10,10,.74);border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:5px 10px;font-size:10px;letter-spacing:.1em;text-transform:uppercase}.celebbody{padding:18px}.celebtop{display:flex;justify-content:space-between;gap:12px;align-items:start}.celebtop h3{font:500 25px Georgia,serif;margin:0}.category{font-size:10px;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;margin-top:5px}.location{color:var(--muted);font-size:12px;margin-top:13px}.bio{color:#b8b8bd;font-size:13px;min-height:42px;margin:10px 0 16px}.price{font-size:13px;color:var(--muted)}.price strong{color:var(--text);font-size:19px}.cardfoot{display:flex;align-items:center;justify-content:space-between;gap:10px;border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
     .empty{border:1px dashed #44464e;border-radius:var(--radius);padding:40px 20px;text-align:center;color:var(--muted);grid-column:1/-1}.empty strong{display:block;color:var(--text);font:24px Georgia,serif;margin-bottom:8px}.notice{border:1px solid #5c4c2e;background:rgba(216,181,109,.08);color:#d9c79f;padding:12px 15px;border-radius:12px;font-size:12px;margin:15px 0}.panel{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px}.dashboard{padding:42px 0 70px}.dashhead{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:22px}.dashhead h2{font:500 34px Georgia,serif;margin:5px 0}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}.tab{padding:9px 13px;border:1px solid var(--line);color:var(--muted);background:transparent;border-radius:999px;font-size:12px}.tab.active{background:var(--gold);border-color:var(--gold);color:#17130c}.tablewrap{overflow:auto}.table{width:100%;border-collapse:collapse;font-size:12px;min-width:620px}.table th,.table td{text-align:left;padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:middle}.table th{color:var(--muted);font-weight:600}.status{display:inline-block;border-radius:99px;padding:4px 8px;background:#34363c;color:#ddd;font-size:10px;text-transform:uppercase;letter-spacing:.07em}.status.pending{background:#4a3b20;color:#f0d18e}.status.confirmed{background:#173c2d;color:#9cdeb8}.status.declined,.status.cancelled{background:#492727;color:#f0a1a1}
     footer{border-top:1px solid var(--line);padding:26px 0 38px;color:#818289;font-size:11px}.footerinner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.modalback{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;padding:18px}.modalback.open{display:flex}.modal{width:min(560px,100%);max-height:92vh;overflow:auto;background:#17191d;border:1px solid #44464e;border-radius:20px;padding:24px;box-shadow:0 25px 90px #0009}.modalhead{display:flex;justify-content:space-between;align-items:start;gap:12px;margin-bottom:18px}.modal h3{font:500 29px Georgia,serif;margin:0}.close{border:0;background:transparent;color:var(--muted);font-size:25px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.formrow{display:flex;flex-direction:column;gap:6px;margin-bottom:12px}.formrow.full{grid-column:1/-1}.formrow label{font-size:11px;color:var(--muted);font-weight:650}.formrow input,.formrow select,.formrow textarea{width:100%;background:#101114;border:1px solid var(--line);border-radius:10px;padding:11px 12px;color:var(--text);outline:none}.formrow textarea{min-height:90px;resize:vertical}.formhint{color:var(--muted);font-size:11px;margin:8px 0}.alert{display:none;padding:10px 12px;border-radius:10px;font-size:12px;margin:10px 0}.alert.show{display:block}.alert.error{background:#482626;color:#f2b1b1}.alert.success{background:#193c2d;color:#a8e0bd}.authswitch{color:var(--muted);font-size:12px;text-align:center;margin:15px 0 0}.linkbtn{color:var(--gold);border:0;background:none;padding:0;text-decoration:underline}.hidden{display:none!important}.userpill{font-size:11px;color:var(--muted);max-width:160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.loading{color:var(--muted);padding:30px;text-align:center;grid-column:1/-1}
+    .uploadrow{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.uploadrow input{flex:1;min-width:180px}
+    .imagepreview{display:flex;align-items:center;gap:12px;margin-top:10px}.imagepreview img{width:82px;height:82px;object-fit:cover;border-radius:12px;border:1px solid var(--line)}.imagepreview .formhint{margin:0}
     @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.navlinks{display:none}.photo{height:245px}}
     @media(max-width:580px){.wrap{padding:0 15px}.nav{height:65px}.brand{font-size:12px}.actions .userpill{display:none}.hero{padding:66px 0 48px}.grid{grid-template-columns:1fr}.photo{height:290px}.sectionhead{display:block}.sectionhead p{margin-top:10px}.formgrid{grid-template-columns:1fr}.formrow.full{grid-column:auto}.dashhead{align-items:flex-start;flex-direction:column}}
   </style>
@@ -70,7 +72,7 @@
       <div class="tabs"><button class="tab active" data-tab="profiles">Talent profiles</button><button class="tab" data-tab="bookings">Bookings</button><button class="tab hidden" id="settingsTab" data-tab="settings">Site settings</button></div>
       <div id="dashProfiles" class="panel"><div class="tablewrap"><table class="table"><thead><tr><th>Profile</th><th>Category</th><th>Location</th><th>Starting price</th><th>Status</th><th>Actions</th></tr></thead><tbody id="profilesRows"><tr><td colspan="6">Loading…</td></tr></tbody></table></div></div>
       <div id="dashBookings" class="panel hidden"><div class="tablewrap"><table class="table"><thead><tr><th>Talent</th><th>Customer</th><th>Experience</th><th>Date</th><th>Status</th><th>Update</th></tr></thead><tbody id="bookingRows"><tr><td colspan="6">Loading…</td></tr></tbody></table></div></div>
-      <div id="dashSettings" class="panel hidden"><h3 style="font:25px Georgia,serif;margin-top:0">Public site settings</h3><form id="settingsForm"><div class="formrow"><label for="settingBrand">Website name</label><input id="settingBrand" maxlength="45" required></div><div class="formrow"><label for="settingTagline">Homepage tagline</label><input id="settingTagline" maxlength="120"></div><button class="btn gold" type="submit">Save site settings</button><div id="settingsAlert" class="alert"></div></form><p class="formhint">Only the platform owner can change these settings. Do not store passwords, private payment information or identity documents here.</p></div>
+      <div id="dashSettings" class="panel hidden"><h3 style="font:25px Georgia,serif;margin-top:0">Public site settings</h3><form id="settingsForm"><div class="formrow"><label for="settingBrand">Website name</label><input id="settingBrand" maxlength="45" required></div><div class="formrow"><label for="settingTagline">Homepage tagline</label><input id="settingTagline" maxlength="120"></div><h3 style="font:22px Georgia,serif;margin:22px 0 10px">Celebrity photo uploads</h3><div class="formrow"><label for="settingCloudName">Cloudinary cloud name</label><input id="settingCloudName" maxlength="100" placeholder="Cloudinary cloud name" autocomplete="off"></div><div class="formrow"><label for="settingUploadPreset">Unsigned upload preset</label><input id="settingUploadPreset" maxlength="100" placeholder="Unsigned upload preset name" autocomplete="off"></div><p class="formhint">Enter public upload identifiers only. Never enter your API secret. Configure the preset as Unsigned, restrict it to JPG, PNG and WEBP images, set a 10 MB limit and set its folder to celebrity-booking.</p><button class="btn gold" type="submit">Save site settings</button><div id="settingsAlert" class="alert"></div></form><p class="formhint">Only the platform owner can change these settings. Upload preset identifiers are public; an unsigned preset cannot enforce admin-only uploads by itself.</p></div>
       <div class="formhint" style="margin-top:13px">Admin account creation will be added through a secure owner-only flow. Do not share your owner login with other admins.</div>
     </div></section>
 
@@ -92,9 +94,10 @@
 
   <!-- Add/edit talent modal -->
   <div id="profileModal" class="modalback" role="dialog" aria-modal="true" aria-labelledby="profileTitle"><div class="modal"><div class="modalhead"><div><div class="eyebrow">Talent management</div><h3 id="profileTitle">Add a profile</h3></div><button class="close" data-close="profileModal" aria-label="Close">×</button></div>
-    <form id="profileForm"><input type="hidden" id="profileId"><div class="formgrid"><div class="formrow"><label for="profileName">Public name</label><input id="profileName" maxlength="90" required></div><div class="formrow"><label for="profileCategory">Category</label><select id="profileCategory" required><option value="">Choose</option><option>Actor</option><option>Musician</option><option>Influencer</option><option>Athlete</option><option>Creator</option><option>Public figure</option><option>Other</option></select></div><div class="formrow"><label for="profileLocation">City / State</label><input id="profileLocation" maxlength="100" placeholder="Los Angeles, CA" required></div><div class="formrow"><label for="profilePrice">Starting price (USD)</label><input id="profilePrice" type="number" min="0" step="1" placeholder="0" required></div><div class="formrow full"><label for="profileImage">Authorized image URL (https://)</label><input id="profileImage" type="url" placeholder="https://…"></div><div class="formrow full"><label for="profileBio">Short bio / experience details</label><textarea id="profileBio" maxlength="700" required></textarea></div><div class="formrow"><label for="profileStatus">Visibility</label><select id="profileStatus"><option value="published">Published</option><option value="draft">Draft</option></select></div></div><p class="formhint">Only publish profiles when the person or their authorized representative has approved the use of their name, image and booking offer. Image upload is not enabled in this zero-budget version; use an authorized public https image URL.</p><div id="profileAlert" class="alert"></div><button class="btn gold" type="submit" style="width:100%">Save profile</button></form>
+    <form id="profileForm"><input type="hidden" id="profileId"><div class="formgrid"><div class="formrow"><label for="profileName">Public name</label><input id="profileName" maxlength="90" required></div><div class="formrow"><label for="profileCategory">Category</label><select id="profileCategory" required><option value="">Choose</option><option>Actor</option><option>Musician</option><option>Influencer</option><option>Athlete</option><option>Creator</option><option>Public figure</option><option>Other</option></select></div><div class="formrow"><label for="profileLocation">City / State</label><input id="profileLocation" maxlength="100" placeholder="Los Angeles, CA" required></div><div class="formrow"><label for="profilePrice">Starting price (USD)</label><input id="profilePrice" type="number" min="0" step="1" placeholder="0" required></div><div class="formrow full"><label for="profileImage">Celebrity picture</label><div class="uploadrow"><input id="profileImage" type="url" placeholder="Paste an authorized https image URL"><button id="uploadProfileImageBtn" class="btn small" type="button">Choose picture</button></div><div id="profileImagePreview" class="imagepreview hidden"><img id="profileImagePreviewImg" alt="Celebrity photo preview"><span class="formhint">Picture preview</span></div></div><div class="formrow full"><label for="profileBio">Short bio / experience details</label><textarea id="profileBio" maxlength="700" required></textarea></div><div class="formrow"><label for="profileStatus">Visibility</label><select id="profileStatus"><option value="published">Published</option><option value="draft">Draft</option></select></div></div><p class="formhint">Only upload and publish pictures when the person or their authorized representative has approved the use of the image. Choose picture opens Cloudinary; the uploaded secure URL is saved with this profile. You may also paste an authorized https image URL.</p><div id="profileAlert" class="alert"></div><button class="btn gold" type="submit" style="width:100%">Save profile</button></form>
   </div></div>
 
+  <script src="https://upload-widget.cloudinary.com/latest/global/all.js" async></script>
   <script type="module">
     import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
     import { getAuth, onAuthStateChanged, createUserWithEmailAndPassword, signInWithEmailAndPassword, signOut, updateProfile } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth.js";
@@ -118,6 +121,7 @@
     let currentRole = "guest";
     let authMode = "login";
     let allProfiles = [];
+    let cloudinaryConfig = { cloudName: "", uploadPreset: "" };
 
     const $ = (id) => document.getElementById(id);
     const show = (id) => $(id).classList.remove("hidden");
@@ -131,6 +135,54 @@
     const money = (n) => new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(Number(n)||0);
     const setAlert = (id, message, kind="error") => { const el=$(id); el.textContent=message; el.className=`alert show ${kind}`; };
     const clearAlert = (id) => { const el=$(id); el.textContent=""; el.className="alert"; };
+    function setImagePreview(url=""){
+      const safe=safeImage(url);
+      $("profileImagePreview").classList.toggle("hidden",!safe);
+      if(safe){$("profileImagePreviewImg").src=safe;}else{$("profileImagePreviewImg").removeAttribute("src");}
+    }
+    async function waitForCloudinaryWidget(){
+      if(window.cloudinary?.createUploadWidget)return window.cloudinary;
+      return await new Promise((resolve,reject)=>{
+        const started=Date.now();
+        const timer=setInterval(()=>{
+          if(window.cloudinary?.createUploadWidget){clearInterval(timer);resolve(window.cloudinary);}
+          else if(Date.now()-started>15000){clearInterval(timer);reject(new Error("Cloudinary upload widget did not load. Refresh the page and try again."));}
+        },250);
+      });
+    }
+    async function openCloudinaryUpload(){
+      clearAlert("profileAlert");
+      if(!canManage()){setAlert("profileAlert","Only authorized administrators can upload profile pictures.");return;}
+      if(!cloudinaryConfig.cloudName||!cloudinaryConfig.uploadPreset){
+        setAlert("profileAlert","The owner must configure Cloudinary under Dashboard → Site settings before picture uploads can be used.");
+        return;
+      }
+      try{
+        const cloudinary=await waitForCloudinaryWidget();
+        const widget=cloudinary.createUploadWidget({
+          cloudName:cloudinaryConfig.cloudName,
+          uploadPreset:cloudinaryConfig.uploadPreset,
+          sources:["local","camera"],
+          multiple:false,
+          maxFileSize:10*1024*1024,
+          clientAllowedFormats:["jpg","jpeg","png","webp"],
+          cropping:true,
+          showAdvancedOptions:false
+        },(error,result)=>{
+          if(error){console.error("Cloudinary upload:",error);setAlert("profileAlert","Image upload failed. Check the Cloudinary upload preset and try again.");return;}
+          if(result?.event==="success"){
+            const url=safeImage(result.info?.secure_url||"");
+            if(!url||!url.startsWith("https://res.cloudinary.com/")){
+              setAlert("profileAlert","Cloudinary returned an unexpected image URL. Please try again.");return;
+            }
+            $("profileImage").value=url;
+            setImagePreview(url);
+            setAlert("profileAlert","Picture uploaded. Save the profile to attach it to the talent listing.","success");
+          }
+        });
+        widget.open();
+      }catch(error){console.error(error);setAlert("profileAlert",error.message||"Could not open Cloudinary uploader.");}
+    }
 
     function setAuthMode(mode){
       authMode=mode; clearAlert("authAlert");
@@ -192,7 +244,7 @@
     }
     function showPage(page){$("dashboard").classList.toggle("hidden",page!=="dashboard");$("myBookings").classList.toggle("hidden",page!=="myBookings");if(page==="dashboard"){$("dashboard").scrollIntoView({behavior:"smooth"});refreshDashboard();}else if(page==="myBookings"){$("myBookings").scrollIntoView({behavior:"smooth"});loadMyBookings();}else window.scrollTo({top:0,behavior:"smooth"});}
     function openProfileEditor(p=null){
-      $("profileTitle").textContent=p?"Edit profile":"Add a profile";$("profileId").value=p?.id||"";$("profileName").value=p?.name||"";$("profileCategory").value=p?.category||"";$("profileLocation").value=p?.location||"";$("profilePrice").value=p?.price??"";$("profileImage").value=p?.imageUrl||"";$("profileBio").value=p?.bio||"";$("profileStatus").value=p?.status||"published";clearAlert("profileAlert");openModal("profileModal");
+      $("profileTitle").textContent=p?"Edit profile":"Add a profile";$("profileId").value=p?.id||"";$("profileName").value=p?.name||"";$("profileCategory").value=p?.category||"";$("profileLocation").value=p?.location||"";$("profilePrice").value=p?.price??"";$("profileImage").value=p?.imageUrl||"";setImagePreview(p?.imageUrl||"");$("profileBio").value=p?.bio||"";$("profileStatus").value=p?.status||"published";clearAlert("profileAlert");openModal("profileModal");
     }
 
     // Navigation and modal events
@@ -201,6 +253,8 @@
     $("logoutBtn").addEventListener("click",async()=>{await signOut(auth);showPage("home");});
     $("dashboardBtn").addEventListener("click",()=>showPage("dashboard"));$("myBookingsBtn").addEventListener("click",()=>showPage("myBookings"));
     $("addProfileBtn").addEventListener("click",()=>openProfileEditor());$("settingsBtn").addEventListener("click",()=>{switchTab("settings");});
+    $("uploadProfileImageBtn").addEventListener("click",openCloudinaryUpload);
+    $("profileImage").addEventListener("input",()=>setImagePreview($("profileImage").value.trim()));
     document.querySelectorAll("[data-close]").forEach(b=>b.addEventListener("click",()=>closeModal(b.dataset.close)));
     document.querySelectorAll(".modalback").forEach(m=>m.addEventListener("click",e=>{if(e.target===m)m.classList.remove("open");}));
     $("searchInput").addEventListener("input",renderProfiles);$("categoryFilter").addEventListener("change",renderProfiles);
@@ -235,12 +289,37 @@
     $("profilesRows").addEventListener("click",async e=>{const edit=e.target.closest("[data-edit]");const del=e.target.closest("[data-delete]");if(edit){const snap=await getDoc(doc(db,"celebrities",edit.dataset.edit));if(snap.exists())openProfileEditor({id:snap.id,...snap.data()});}if(del&&confirm("Delete this talent profile? This cannot be undone.")){try{await deleteDoc(doc(db,"celebrities",del.dataset.delete));await loadProfiles();await loadAdminProfiles();}catch(err){alert("Could not delete profile. Check your Firestore rules.");}}});
     $("bookingRows").addEventListener("change",async e=>{const sel=e.target.closest("[data-booking-status]");if(!sel)return;try{await updateDoc(doc(db,"bookings",sel.dataset.bookingStatus),{status:sel.value,updatedAt:serverTimestamp()});}catch(err){alert("Could not update booking status. Check your Firestore rules.");await loadAdminBookings();}});
 
-    async function loadSettings(){try{const snap=await getDoc(doc(db,"siteSettings","public"));const d=snap.exists()?snap.data():{};$("settingBrand").value=d.brandName||"Celebrity Booking";$("settingTagline").value=d.tagline||"Experiences & appearances";}catch(e){console.error(e);}}
-    $("settingsForm").addEventListener("submit",async e=>{e.preventDefault();if(!isOwner())return;try{const brandName=$("settingBrand").value.trim();const tagline=$("settingTagline").value.trim();await setDoc(doc(db,"siteSettings","public"),{brandName,tagline,updatedAt:serverTimestamp()},{merge:true});$("brandName").textContent=brandName.toUpperCase();$("footerBrand").textContent=brandName;setAlert("settingsAlert","Site settings saved.","success");}catch(e){console.error(e);setAlert("settingsAlert","Could not save settings. Check Firestore rules.");}});
+    async function loadSettings(){
+      try{
+        const snap=await getDoc(doc(db,"siteSettings","public"));
+        const d=snap.exists()?snap.data():{};
+        cloudinaryConfig={cloudName:d.cloudinaryCloudName||"",uploadPreset:d.cloudinaryUploadPreset||""};
+        if(isOwner()){
+          $("settingBrand").value=d.brandName||"Celebrity Booking";
+          $("settingTagline").value=d.tagline||"Experiences & appearances";
+          $("settingCloudName").value=cloudinaryConfig.cloudName;
+          $("settingUploadPreset").value=cloudinaryConfig.uploadPreset;
+        }
+      }catch(e){console.error(e);}
+    }
+    $("settingsForm").addEventListener("submit",async e=>{
+      e.preventDefault();if(!isOwner())return;
+      try{
+        const brandName=$("settingBrand").value.trim();
+        const tagline=$("settingTagline").value.trim();
+        const cloudName=$("settingCloudName").value.trim();
+        const uploadPreset=$("settingUploadPreset").value.trim();
+        if(Boolean(cloudName)!==Boolean(uploadPreset)){setAlert("settingsAlert","Enter both the Cloudinary cloud name and upload preset, or leave both blank.");return;}
+        await setDoc(doc(db,"siteSettings","public"),{brandName,tagline,cloudinaryCloudName:cloudName,cloudinaryUploadPreset:uploadPreset,updatedAt:serverTimestamp()},{merge:true});
+        cloudinaryConfig={cloudName,uploadPreset};
+        $("brandName").textContent=brandName.toUpperCase();$("footerBrand").textContent=brandName;
+        setAlert("settingsAlert","Site settings saved. Cloudinary image uploads are ready when the preset is valid.","success");
+      }catch(e){console.error(e);setAlert("settingsAlert","Could not save settings. Check Firestore rules.");}
+    });
 
     onAuthStateChanged(auth,async user=>{
       currentUser=user;currentRole="guest";
-      if(user){await loadRole(user);if(isOwner())await loadSettings();}
+      if(user){await loadRole(user);if(canManage())await loadSettings();}
       updateNav();
       if(canManage()){show("dashboardBtn");}else hide("dashboardBtn");
       if(!user){hide("dashboard");hide("myBookings");}
