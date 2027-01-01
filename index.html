@@ -293,7 +293,7 @@
       try{
         const snap=await getDoc(doc(db,"siteSettings","public"));
         const d=snap.exists()?snap.data():{};
-        cloudinaryConfig={cloudName:d.cloudinaryCloudName||"",uploadPreset:d.cloudinaryUploadPreset||""};
+        cloudinaryConfig={cloudName:d.cloudinaryCloudName||"povc3jkq",uploadPreset:d.cloudinaryUploadPreset||"celebrity_booking_uploads"};
         if(isOwner()){
           $("settingBrand").value=d.brandName||"Celebrity Booking";
           $("settingTagline").value=d.tagline||"Experiences & appearances";
