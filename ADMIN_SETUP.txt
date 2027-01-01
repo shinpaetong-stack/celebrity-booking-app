@@ -1,0 +1,50 @@
+CELEBRITY BOOKING APP
+ADMIN ACCOUNT SETUP GUIDE
+================================
+
+Your website:
+https://shinpaetong-stack.github.io/celebrity-booking-app/
+
+OWNER ACCOUNT
+The owner account is the account you already use to manage the website.
+Never share the owner's email/password with admins.
+
+HOW TO ADD EACH OF YOUR THREE ADMINS
+Repeat these steps separately for each admin.
+
+1. Ask the person to open the public website.
+2. They should select "Create account" and register using their own name, email address and password.
+3. Ask them to tell you the exact email address they registered with. Do not ask for their password.
+4. While signed in to your OWNER Google/Firebase account, open:
+   https://console.firebase.google.com/project/celebrity-booking--app/authentication/users
+5. Find the new admin account in the Authentication users list and copy its User UID.
+   Make sure the email address matches the person you are adding.
+6. Open Firestore here:
+   https://console.firebase.google.com/project/celebrity-booking--app/firestore
+7. Open the "users" collection and find the document whose document ID is the exact UID you copied.
+   Website registration normally creates this document automatically.
+8. Open that document and change its "role" field from "customer" to "admin".
+   Keep the document ID and the other fields (such as email and displayName) unchanged.
+   If the role field is missing, add a field named role with type string and value admin.
+9. Save the change.
+10. Ask the admin to sign out of the website and sign in again. They should then see the Dashboard.
+
+WHAT AN ADMIN CAN DO
+- Add, edit and remove talent profiles.
+- Upload profile pictures and manage profile visibility.
+- View and update booking requests.
+
+WHAT AN ADMIN CANNOT DO
+- Change owner-only website settings.
+- Change user roles or create other admins through the website.
+- Change the owner's account or take ownership.
+
+IMPORTANT SECURITY NOTES
+- Only promote people you trust. Give each person their own account.
+- Never share your owner password or Firebase sign-in.
+- Do not change the document ID or UID. The Firestore document ID must exactly match that person's Firebase Authentication UID.
+- To remove an admin's access, change their users/{UID} role field back to customer. To block their sign-in completely, also disable their account in Firebase Authentication.
+- Keep Firebase project access private. Admins should not be added as Firebase project members; they only need their website account.
+- The current photo uploader uses a public unsigned Cloudinary preset. The website's admin controls do not make that upload preset private; consider signed uploads through a trusted backend before scaling up.
+
+If anything looks different in Firebase Console, stop before changing other fields and ask the website owner for help.
